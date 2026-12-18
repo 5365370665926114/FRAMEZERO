@@ -1,0 +1,162 @@
+{
+  "file": "ssstik.io_1797557481935.mp4",
+  "sha256": "3932822bd7967b5baa04c596502d931eae8435c33ce9c75c060446dd7f5ab5bb",
+  "size_bytes": 38946502,
+  "duration": 17.0,
+  "width": 1080,
+  "height": 1080,
+  "frame_rate": "60/1",
+  "codec": "h264",
+  "possible_cuts": [
+    {
+      "seconds": 6.467,
+      "difference": 0.596
+    },
+    {
+      "seconds": 6.8,
+      "difference": 0.333
+    },
+    {
+      "seconds": 7.133,
+      "difference": 0.376
+    },
+    {
+      "seconds": 8.4,
+      "difference": 0.5
+    },
+    {
+      "seconds": 9.0,
+      "difference": 0.5
+    },
+    {
+      "seconds": 9.6,
+      "difference": 0.43
+    },
+    {
+      "seconds": 9.933,
+      "difference": 0.365
+    },
+    {
+      "seconds": 10.2,
+      "difference": 0.523
+    },
+    {
+      "seconds": 11.267,
+      "difference": 0.596
+    },
+    {
+      "seconds": 11.933,
+      "difference": 0.376
+    },
+    {
+      "seconds": 13.2,
+      "difference": 0.5
+    },
+    {
+      "seconds": 13.8,
+      "difference": 0.5
+    },
+    {
+      "seconds": 14.4,
+      "difference": 0.43
+    },
+    {
+      "seconds": 14.733,
+      "difference": 0.365
+    },
+    {
+      "seconds": 15.0,
+      "difference": 0.736
+    }
+  ],
+  "audio": {
+    "present": true,
+    "sample_rate_analysis": 22050,
+    "estimated_bpm_not_verified": 198.8,
+    "peak_level_dbfs": 16.17,
+    "peak_candidates_seconds": [
+      0.035,
+      0.337,
+      0.639,
+      1.242,
+      1.846,
+      2.136,
+      2.392,
+      3.042,
+      3.495,
+      3.657,
+      3.936,
+      4.238,
+      4.4,
+      4.54,
+      4.69,
+      4.83,
+      5.004,
+      5.143,
+      5.445,
+      5.747,
+      5.898,
+      6.049,
+      6.339,
+      6.455,
+      6.641,
+      6.803,
+      6.943,
+      7.094,
+      7.233,
+      7.372,
+      7.546,
+      7.674,
+      7.837,
+      8.022,
+      8.139,
+      8.301,
+      8.44,
+      8.603,
+      8.742,
+      8.87,
+      9.033,
+      9.207,
+      9.346,
+      9.485,
+      9.636,
+      9.81,
+      9.938,
+      10.077,
+      10.24,
+      10.426,
+      10.542,
+      10.693,
+      10.844,
+      11.006,
+      11.146,
+      11.436,
+      11.598,
+      11.738,
+      11.889,
+      12.04,
+      12.202,
+      12.341,
+      12.516,
+      12.643,
+      12.829,
+      12.945,
+      13.096,
+      13.247,
+      13.41,
+      13.537,
+      13.839,
+      13.99,
+      14.141,
+      14.292,
+      14.443,
+      14.594,
+      14.745,
+      14.896,
+      15.035,
+      15.337,
+      15.639
+    ]
+  },
+  "notes": "Automated candidates only; verify against original playback. Contact sheet times approximate."
+}

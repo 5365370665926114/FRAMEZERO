@@ -1,0 +1,1 @@
+Leia CLAUDE.md e docs/. Faça inventário das mídias e hardware. Crie conceito original para: $ARGUMENTS. Planeje cenas, valide JSON, renderize previews, revise e corrija. Entregue master, fontes editáveis e relatório com resultados reais. Não prometa sucesso sem render.

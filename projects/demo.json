@@ -1,0 +1,7 @@
+{
+  "title": "Eclipse — estudo original",
+  "fps": 60, "width": 1080, "height": 1920, "duration_frames": 180,
+  "scenes": [
+    {"id": "eclipse", "start": 0, "end": 180, "concept": "Revelação de palavra metálica entre anéis orbitais e luz âmbar", "camera": "dolly lento e órbita curta", "light": "luz de área âmbar e ciano", "audio": "sem faixa no demo; inserir faixa autorizada"}
+  ]
+}

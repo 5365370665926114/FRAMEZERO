@@ -1,0 +1,1 @@
+Revise $ARGUMENTS como supervisor de VFX. Inspecione frames, transições e áudio; execute verificações técnicas. Separe falhas observadas de hipóteses. Corrija fontes, renderize outra versão e documente diferenças.
